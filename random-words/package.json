@@ -1,0 +1,12 @@
+{
+  "name": "random-words",
+  "version": "1.0.0",
+  "description": "Generate random words from phoneme combinations",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "keywords": ["random", "words", "generator"],
+  "license": "MIT"
+}
